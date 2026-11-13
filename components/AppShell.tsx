@@ -4,7 +4,6 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useAuth } from './AuthProvider';
 
-// adminOnly só esconde o menu. Quem bloqueia de verdade é a API, com 403.
 const NAV_ITEMS = [
   { href: '/dashboard', label: 'Dashboard', adminOnly: false },
   { href: '/dashboard/categories', label: 'Categorias', adminOnly: false },

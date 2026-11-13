@@ -4,8 +4,7 @@ export function formatCurrency(value: number | string) {
   return currency.format(Number(value));
 }
 
-// YYYY-MM-DD para DD/MM/YYYY. Sem new Date(): ele leria a data como UTC e, no
-// fuso do Brasil, mostraria o dia anterior.
+// Sem new Date(): leria como UTC e mostraria o dia anterior no Brasil.
 export function formatDate(date: string | null) {
   if (!date) {
     return '-';

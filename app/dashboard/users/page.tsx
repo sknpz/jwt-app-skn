@@ -122,7 +122,6 @@ export default function UsersPage() {
   return (
     <>
       <h1>Atendentes</h1>
-      {/* Só para não mostrar uma tela vazia: quem bloqueia de verdade é a API, com 403. */}
       {user && (user.isAdmin
         ? <UsersAdmin currentUserId={user.id} />
         : <p className="alert alert-error">Acesso restrito a administradores.</p>)}

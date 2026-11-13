@@ -2,8 +2,6 @@ import axios from 'axios';
 import publicApi from '@/lib/api';
 import { clearSessionTokens, getSessionTokens, setSessionTokens } from '@/lib/session';
 
-// Troca o refresh token do cookie por um novo par. Os tokens ficam só nos cookies:
-// a resposta para o navegador não leva nenhum deles.
 export async function POST() {
   const { refreshToken } = await getSessionTokens();
   if (!refreshToken) {

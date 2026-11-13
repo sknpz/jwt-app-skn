@@ -5,7 +5,7 @@ import api, { getErrorMessage } from '@/lib/http';
 import type { User } from '@/lib/types';
 
 type AuthContextValue = {
-  user: User | null; // null enquanto o /auth/me não respondeu
+  user: User | null;
   error: string | null;
   logout: () => Promise<void>;
 };
@@ -16,7 +16,6 @@ async function logout() {
   try {
     await api.post('/logout', null, { baseURL: '/api/session' });
   } finally {
-    // Recarrega a página inteira para não sobrar nada do usuário na memória.
     window.location.href = '/';
   }
 }
@@ -31,8 +30,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       .catch((requestError) => setError(getErrorMessage(requestError, 'Não foi possível carregar a sessão')));
   }, []);
 
-  // As telas são sempre renderizadas, mesmo antes de o usuário carregar: o Next
-  // precisa delas para validar a navegação, e a estrutura da página aparece na hora.
+  // Sempre renderiza as telas: o Next precisa delas para validar a navegação.
   return <AuthContext.Provider value={{ user, error, logout }}>{children}</AuthContext.Provider>;
 }
 

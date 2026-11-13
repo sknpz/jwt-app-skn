@@ -17,7 +17,6 @@ body {
 h1 { color: #5C2034; margin: 0 0 20px; font-size: 26px; }
 h2 { color: #5C2034; margin: 0 0 12px; font-size: 18px; }
 
-/* Botões */
 .btn {
   border: 1px solid var(--borda);
   border-radius: 6px;
@@ -45,10 +44,8 @@ h2 { color: #5C2034; margin: 0 0 12px; font-size: 18px; }
 .btn-light { background: transparent; color: #fff; border-color: rgba(255, 255, 255, .6); }
 .btn-light:hover { background: rgba(255, 255, 255, .15); }
 
-/* Login */
 .login { max-width: 380px; margin: 80px auto; padding: 0 16px; }
 
-/* Formulários */
 .form { display: flex; flex-direction: column; gap: 14px; }
 .field { display: flex; flex-direction: column; gap: 4px; font-size: 14px; font-weight: 500; }
 .field input, .field select {
@@ -60,13 +57,11 @@ h2 { color: #5C2034; margin: 0 0 12px; font-size: 18px; }
   background: #fff;
 }
 
-/* Avisos */
 .alert { margin: 0; padding: 10px 12px; border-radius: 6px; font-size: 14px; }
 .alert-error { background: #fbeaea; color: #8f1d17; }
 .alert-success { background: #e8f4ea; color: #1d6b2c; }
 .page-message { margin: 40px auto; max-width: 480px; text-align: center; }
 
-/* Estrutura */
 .topbar {
   display: flex;
   flex-wrap: wrap;
@@ -83,13 +78,11 @@ h2 { color: #5C2034; margin: 0 0 12px; font-size: 18px; }
 .user { display: flex; align-items: center; gap: 10px; font-size: 14px; }
 .content { max-width: 1100px; margin: 0 auto; padding: 24px 16px; }
 
-/* Cards do dashboard */
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
 .card { display: flex; flex-direction: column; gap: 6px; padding: 18px; background: #fff; border: 1px solid var(--borda); border-radius: 10px; }
 .card-label { font-size: 14px; color: var(--texto-suave); }
 .card-value { font-size: 30px; color: var(--unipar-vinho); }
 
-/* Telas de cadastro */
 .content > .alert { margin-bottom: 16px; }
 .btn-primary { background: var(--unipar-vinho); border-color: var(--unipar-vinho); color: #fff; }
 .btn-primary:hover { background: #4a1a2a; }
@@ -110,7 +103,6 @@ h2 { color: #5C2034; margin: 0 0 12px; font-size: 18px; }
 .check { display: flex; align-items: center; gap: 6px; padding: 3px 0; font-size: 14px; }
 .hint { font-size: 13px; color: var(--texto-suave); }
 
-/* Tabelas */
 .table-wrap { overflow-x: auto; background: #fff; border: 1px solid var(--borda); border-radius: 10px; }
 .table { width: 100%; border-collapse: collapse; font-size: 14px; }
 .table th, .table td { padding: 10px 12px; text-align: left; border-bottom: 1px solid #eeebec; }

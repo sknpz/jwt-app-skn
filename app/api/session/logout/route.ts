@@ -12,12 +12,10 @@ export async function POST() {
       { headers: { Authorization: `Bearer ${accessToken}` } }
     );
   } catch (error) {
-    // A rota de logout da API exige access token válido. Com 401, os cookies ficam:
-    // o interceptor renova a sessão e repete esta chamada, e o refresh token é revogado.
+    // A API exige access válido: com 401 o interceptor renova, repete e o refresh é revogado.
     if (axios.isAxiosError(error) && error.response?.status === 401) {
       return Response.json({ error: 'Token expirado' }, { status: 401 });
     }
-    // Outra falha (API fora do ar): a sessão local acaba do mesmo jeito.
   }
 
   await clearSessionTokens();

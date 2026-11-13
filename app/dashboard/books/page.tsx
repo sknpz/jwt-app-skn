@@ -34,7 +34,6 @@ export default function BooksPage() {
     const form = event.currentTarget;
     const data = {
       ...formValues(form),
-      // Vários checkboxes com o mesmo nome: getAll traz todos os marcados.
       authorIds: new FormData(form).getAll('authorIds').map(Number),
     };
     const saved = await action.run(async () => {

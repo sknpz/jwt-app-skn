@@ -33,7 +33,6 @@ export default function LoansPage() {
       });
       return `Empréstimo registrado. Devolver até ${formatDate(data.dueDate)}.`;
     });
-    // Mesmo na recusa o estoque pode ter mudado: atualiza as listas.
     reload();
     reloadBooks();
     if (created) {

@@ -12,7 +12,7 @@ export default function CategoriesPage() {
   const { user } = useAuth();
   const { items: categories, loading, error, reload } = useApiList<Category>('/categories');
   const [editing, setEditing] = useState<Category | null>(null);
-  const [formVersion, setFormVersion] = useState(0); // mudar a key recria o form limpo
+  const [formVersion, setFormVersion] = useState(0);
   const action = useAction();
 
   async function save(event: FormEvent<HTMLFormElement>) {

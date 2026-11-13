@@ -38,7 +38,6 @@ export default function Dashboard() {
   return (
     <>
       <h1>Dashboard</h1>
-      {/* Os relatórios são só do administrador (a API responde 403 para atendente). */}
       {user && (user.isAdmin ? <AdminCards /> : <p>Olá, {user.name}. Use o menu acima para atender os leitores.</p>)}
     </>
   );

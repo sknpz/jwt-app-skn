@@ -2,9 +2,7 @@ import { NextRequest } from 'next/server';
 import { API_URL } from '@/lib/api';
 import { getSessionTokens } from '@/lib/session';
 
-// Repassa a chamada da tela para a API, trocando o cookie pelo header
-// Authorization. Status e corpo voltam como vieram, inclusive o 401 que dispara
-// o refresh no interceptor de lib/http.ts.
+// Repassa para a API trocando o cookie pelo header Authorization (o 401 volta como veio).
 async function forward(request: NextRequest, context: RouteContext<'/api/v1/[...path]'>) {
   const { path } = await context.params;
   const { accessToken } = await getSessionTokens();
